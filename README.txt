@@ -1,0 +1,1 @@
+Откройте index.html. Для mednet.ru вставьте embed.html в контейнер страницы и разместите папку tyumen рядом со страницей либо исправьте пути в embed.html. В head добавьте <meta name="robots" content="noindex,nofollow"> по образцу Астрахани. Портреты и снимки размещены локально.
